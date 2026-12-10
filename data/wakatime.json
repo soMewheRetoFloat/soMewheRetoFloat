@@ -1,17 +1,13 @@
 {
   "range": "last_7_days_including_today",
-  "start": "2026-12-02T15:00:00Z",
-  "end": "2026-12-09T14:59:59Z",
+  "start": "2026-12-03T15:00:00Z",
+  "end": "2026-12-10T14:59:59Z",
   "timezone": "Asia/Tokyo",
   "is_including_today": true,
-  "fetched_at": "2026-12-09T03:44:58.513600+00:00",
-  "total_seconds_including_other_language": 103478.937635,
-  "human_readable_total_including_other_language": "28 hrs 44 mins 39 secs",
+  "fetched_at": "2026-12-10T07:37:52.728126+00:00",
+  "total_seconds_including_other_language": 129180.842697,
+  "human_readable_total_including_other_language": "35 hrs 53 mins 1 secs",
   "daily_totals": [
-    {
-      "date": "2026-12-03",
-      "total_seconds": 29703.094938
-    },
     {
       "date": "2026-12-04",
       "total_seconds": 18815.920352
@@ -34,121 +30,113 @@
     },
     {
       "date": "2026-12-09",
-      "total_seconds": 8455.0
+      "total_seconds": 42534.0
+    },
+    {
+      "date": "2026-12-10",
+      "total_seconds": 21326.0
     }
   ],
   "languages": [
     {
       "name": "Other",
-      "total_seconds": 62048.503508,
-      "percent": 59.9624473599284,
-      "text": "17 hrs 14 mins 9 secs"
-    },
-    {
-      "name": "Python",
-      "total_seconds": 19252.33603,
-      "percent": 18.605077004084183,
-      "text": "5 hrs 20 mins 52 secs"
+      "total_seconds": 102735.287046,
+      "percent": 79.52826820225243,
+      "text": "28 hrs 32 mins 15 secs"
     },
     {
       "name": "Markdown",
-      "total_seconds": 16602.388315,
-      "percent": 16.044219910298466,
-      "text": "4 hrs 36 mins 42 secs"
+      "total_seconds": 16420.091651,
+      "percent": 12.710933996238227,
+      "text": "4 hrs 33 mins 40 secs"
     },
     {
-      "name": "JSON",
-      "total_seconds": 3435.7439999999997,
-      "percent": 3.3202350918201904,
-      "text": "57 mins 16 secs"
+      "name": "Python",
+      "total_seconds": 8371.999,
+      "percent": 6.480836341683367,
+      "text": "2 hrs 19 mins 32 secs"
     },
     {
       "name": "JavaScript",
       "total_seconds": 1236.401,
-      "percent": 1.1948334881066738,
+      "percent": 0.9571086348306609,
       "text": "20 mins 36 secs"
     },
     {
-      "name": "Bash",
-      "total_seconds": 677.111787,
-      "percent": 0.6543474473891182,
-      "text": "11 mins 17 secs"
-    },
-    {
-      "name": "Lark",
-      "total_seconds": 203.334995,
-      "percent": 0.19649892011572545,
-      "text": "3 mins 23 secs"
+      "name": "JSON",
+      "total_seconds": 393.94599999999997,
+      "percent": 0.30495698261081916,
+      "text": "6 mins 34 secs"
     },
     {
       "name": "TypeScript",
       "total_seconds": 20.087,
-      "percent": 0.019411679767000152,
+      "percent": 0.015549519248078479,
       "text": "20 secs"
     },
     {
       "name": "C++",
       "total_seconds": 3.031,
-      "percent": 0.0029290984902562585,
+      "percent": 0.002346323136402941,
       "text": "3 secs"
     }
   ],
   "editors": [
     {
       "name": "Antigravity CLI",
-      "total_seconds": 68587.573786,
-      "percent": 66.28167562748673,
-      "text": "19 hrs 3 mins 8 secs"
+      "total_seconds": 112447.870589,
+      "percent": 87.04686255434328,
+      "text": "31 hrs 14 mins 8 secs"
     },
     {
       "name": "Codex Exec",
-      "total_seconds": 23415.92331,
-      "percent": 22.628685455386776,
-      "text": "6 hrs 30 mins 16 secs"
-    },
-    {
-      "name": "Codex Vscode",
-      "total_seconds": 5008.392052,
-      "percent": 4.840011084831621,
-      "text": "1 hrs 23 mins 28 secs"
+      "total_seconds": 6922.935584000001,
+      "percent": 5.35910390384903,
+      "text": "1 hrs 55 mins 23 secs"
     },
     {
       "name": "ChatGPT",
-      "total_seconds": 4900.117596,
-      "percent": 4.7353767906703155,
-      "text": "1 hrs 21 mins 40 secs"
+      "total_seconds": 4501.05159,
+      "percent": 3.4843027000198763,
+      "text": "1 hrs 15 mins 1 secs"
+    },
+    {
+      "name": "Codex Vscode",
+      "total_seconds": 3759.411008,
+      "percent": 2.910192354773442,
+      "text": "1 hrs 2 mins 39 secs"
     },
     {
       "name": "VS Code",
       "total_seconds": 1446.026926,
-      "percent": 1.3974118395963373,
+      "percent": 1.1193818648417762,
       "text": "24 mins 6 secs"
-    },
-    {
-      "name": "Antigravity",
-      "total_seconds": 55.517965,
-      "percent": 0.053651464026261884,
-      "text": "56 secs"
     },
     {
       "name": "Antigravity Desktop",
       "total_seconds": 45.0,
-      "percent": 0.043487110544880116,
+      "percent": 0.03483488655167679,
       "text": "45 secs"
+    },
+    {
+      "name": "Antigravity",
+      "total_seconds": 38.161,
+      "percent": 0.029540757904411952,
+      "text": "38 secs"
     },
     {
       "name": "Codex CLI",
       "total_seconds": 20.386,
-      "percent": 0.01970062745706502,
+      "percent": 0.01578097771649962,
       "text": "20 secs"
     }
   ],
   "operating_systems": [
     {
       "name": "Mac",
-      "total_seconds": 103478.937635,
+      "total_seconds": 129180.842697,
       "percent": 100.0,
-      "text": "28 hrs 44 mins 39 secs"
+      "text": "35 hrs 53 mins 1 secs"
     }
   ]
 }
