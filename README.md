@@ -30,33 +30,33 @@
 
 | Name | Time | Share |
 | --- | ---: | ---: |
-| Other | 33 hrs 32 mins 9 secs | 81.57% |
-| TeX | 1 hrs 52 mins 5 secs | 4.54% |
-| Markdown | 1 hrs 26 mins 50 secs | 3.52% |
-| Python | 1 hrs 8 mins 24 secs | 2.77% |
-| Swift | 59 mins 15 secs | 2.40% |
+| Other | 29 hrs 31 mins 59 secs | 83.78% |
+| TeX | 1 hrs 52 mins 5 secs | 5.30% |
+| Markdown | 1 hrs 1 mins 8 secs | 2.89% |
+| Swift | 59 mins 15 secs | 2.80% |
+| Python | 54 mins 21 secs | 2.57% |
 
 **🔥 Editors**
 
 | Name | Time | Share |
 | --- | ---: | ---: |
-| Antigravity CLI | 20 hrs 36 mins 54 secs | 50.14% |
-| ChatGPT | 10 hrs 28 mins 22 secs | 25.47% |
-| Codex Vscode | 7 hrs 33 mins 6 secs | 18.37% |
-| Codex Exec | 2 hrs 23 mins 44 secs | 5.83% |
-| Antigravity | 3 mins 9 secs | 0.13% |
+| Antigravity CLI | 17 hrs 32 mins 43 secs | 49.77% |
+| ChatGPT | 11 hrs 24 mins 25 secs | 32.36% |
+| Codex Vscode | 4 hrs 16 mins 44 secs | 12.14% |
+| Codex Exec | 1 hrs 56 mins 28 secs | 5.51% |
+| Antigravity | 3 mins 9 secs | 0.15% |
 
 **💻 Operating Systems**
 
 | Name | Time | Share |
 | --- | ---: | ---: |
-| Mac | 41 hrs 6 mins 54 secs | 100.00% |
+| Mac | 35 hrs 15 mins 8 secs | 100.00% |
 
-Range: 2026-12-25 → 2026-12-31
+Range: 2026-12-26 → 2027-01-01
 
-Last 7 days total: 41 hrs 6 mins 54 secs
+Last 7 days total: 35 hrs 15 mins 8 secs
 
-Last synced: 2026-12-31 08:37 Asia/Tokyo
+Last synced: 2027-01-01 08:36 Asia/Tokyo
 <!-- WAKATIME:END -->
 
 ### 🧰 Tech Stack
